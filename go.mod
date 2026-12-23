@@ -12,10 +12,10 @@ go 1.26.0
 
 //replace github.com/hedzr/tuilive => ../tuilive
 
-require github.com/hedzr/is v0.9.11
+require github.com/hedzr/is v0.9.12
 
 require (
-	golang.org/x/net v0.63.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
-	golang.org/x/term v0.48.0 // indirect
+	golang.org/x/net v0.65.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/term v0.49.0 // indirect
 )
